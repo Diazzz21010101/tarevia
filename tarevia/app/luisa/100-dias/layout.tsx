@@ -15,7 +15,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title: 'Para Luisa · Cien días',
-    description: 'Una carta privada de Casa Vesper.',
+    description: 'Una carta privada de admisión a Hogwarts para Luisa.',
     type: 'website',
   },
 };

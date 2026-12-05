@@ -42,11 +42,11 @@ export default function ReasonsScene({ onContinue, playSfx, reduced }: ReasonsSc
         <header className="lv-scene-head">
           <p className="lv-kicker">
             <span className="lv-kicker-line" aria-hidden="true" />
-            Casa Vesper · Anexo del corazón
+            Hogwarts · Anexo del corazón
             <span className="lv-kicker-line" aria-hidden="true" />
           </p>
           <h1 className="lv-scene-title" id="lv-reasons-title" data-autofocus tabIndex={-1}>
-            Las razones de <em>tu selección</em>
+            Las razones de <em>tu admisión</em>
           </h1>
           <p className="lv-scene-lead">
             Siete cartas, siete razones. Ábrelas una a una y quédate con la que más se parezca a lo que sientes.
@@ -136,7 +136,7 @@ export default function ReasonsScene({ onContinue, playSfx, reduced }: ReasonsSc
             onClick={onContinue}
             disabled={!allOpened}
           >
-            {allOpened ? 'Continuar al nombramiento' : `Faltan ${REASONS.length - openedCount} razones`}
+            {allOpened ? 'Continuar a los compromisos' : `Faltan ${REASONS.length - openedCount} razones`}
             {allOpened ? (
               <ArrowRight size={17} strokeWidth={1.7} />
             ) : (

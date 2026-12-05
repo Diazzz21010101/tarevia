@@ -78,7 +78,7 @@ export default function AnniversaryScene({ onContinue, playSfx, reduced }: Anniv
               </span>
               <span className="lv-dial-number">{days}</span>
               <span className="lv-dial-word">días</span>
-              <span className="lv-dial-roman">Casa Vesper · MMXXVI</span>
+              <span className="lv-dial-roman">Hogwarts · MMXXVI</span>
             </span>
           </div>
           <p className="lv-sr-only">Cien días.</p>
@@ -90,7 +90,7 @@ export default function AnniversaryScene({ onContinue, playSfx, reduced }: Anniv
         <div className="lv-anniversary-copy">
           <p className="lv-kicker">
             <span className="lv-kicker-line" aria-hidden="true" />
-            Casa Vesper · Capítulo VI
+            Hogwarts · Capítulo VI
             <span className="lv-kicker-line" aria-hidden="true" />
           </p>
 

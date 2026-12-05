@@ -65,12 +65,12 @@ export default function RevealScene({ onContinue, playSfx, reduced }: RevealScen
           <div className="lv-reveal-awaiting">
             <p className="lv-kicker">
               <span className="lv-kicker-line" aria-hidden="true" />
-              Casa Vesper · Acta del corazón · N.º 100
+              Hogwarts · Acta del corazón · N.º 100
               <span className="lv-kicker-line" aria-hidden="true" />
             </p>
 
             <h1 className="lv-reveal-intro" id="lv-reveal-title" data-autofocus tabIndex={-1}>
-              El resultado de tu selección es
+              El veredicto de admisiones es
               <span className="lv-suspense" aria-hidden="true">
                 <i />
                 <i />
@@ -95,7 +95,7 @@ export default function RevealScene({ onContinue, playSfx, reduced }: RevealScen
               onClick={breakSeal}
               disabled={phase === 'opening'}
             >
-              {phase === 'opening' ? 'El sello está cediendo...' : 'Romper el sello'}
+              {phase === 'opening' ? 'El sello está cediendo...' : 'Abrir el veredicto'}
               {phase === 'opening' ? <Sparkles size={17} strokeWidth={1.6} /> : <ArrowRight size={17} strokeWidth={1.7} />}
             </button>
 
@@ -122,7 +122,7 @@ export default function RevealScene({ onContinue, playSfx, reduced }: RevealScen
 
             <p className="lv-kicker lv-result-kicker">
               <span className="lv-kicker-line" aria-hidden="true" />
-              Casa Vesper · Acta del corazón · N.º 100
+              Hogwarts · Acta del corazón · N.º 100
               <span className="lv-kicker-line" aria-hidden="true" />
             </p>
 
@@ -132,7 +132,7 @@ export default function RevealScene({ onContinue, playSfx, reduced }: RevealScen
 
             <h2 className="lv-result-title" id="lv-result-title" ref={resultRef} tabIndex={-1}>
               ¡Has sido
-              <span>seleccionada!</span>
+              <span>admitida!</span>
             </h2>
 
             <span className="lv-result-rule" aria-hidden="true">
@@ -145,7 +145,7 @@ export default function RevealScene({ onContinue, playSfx, reduced }: RevealScen
             <p className="lv-result-note">{REVEAL_NOTE}</p>
 
             <button type="button" className="lv-btn lv-btn--gold" onClick={onContinue}>
-              Leer las razones de tu selección
+              Leer las razones de tu admisión
               <ArrowRight size={17} strokeWidth={1.7} />
             </button>
 

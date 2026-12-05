@@ -25,7 +25,7 @@ export default function LuisaExperience() {
   const [changing, setChanging] = useState(false);
   const [generation, setGeneration] = useState(0);
   const reduced = useReducedMotion();
-  const { enabled: soundEnabled, toggle: toggleSound, playSfx } = useSoundscape();
+  const { enabled: soundEnabled, toggle: toggleSound, startMusic, playSfx } = useSoundscape();
 
   const mainRef = useRef<HTMLElement>(null);
   const timers = useRef<number[]>([]);
@@ -103,7 +103,7 @@ export default function LuisaExperience() {
   const renderScene = (index: number) => {
     switch (index) {
       case 0:
-        return <EnvelopeScene onOpened={() => navigate(1)} playSfx={playSfx} reduced={reduced} />;
+        return <EnvelopeScene onOpened={() => navigate(1)} onInteraction={startMusic} playSfx={playSfx} reduced={reduced} />;
       case 1:
         return <LetterScene onContinue={() => navigate(2)} playSfx={playSfx} reduced={reduced} />;
       case 2:
@@ -164,7 +164,7 @@ export default function LuisaExperience() {
 
       <div className="lv-footnote" aria-hidden="true">
         <span />
-        Casa Vesper · Para Luisa · N.º 100
+        Hogwarts · Para Luisa · N.º 100
         <span />
       </div>
 

@@ -7,11 +7,12 @@ import type { SoundName } from './useSoundscape';
 
 type EnvelopeSceneProps = {
   onOpened: () => void;
+  onInteraction: () => void;
   playSfx: (sound: SoundName) => void;
   reduced: boolean;
 };
 
-export default function EnvelopeScene({ onOpened, playSfx, reduced }: EnvelopeSceneProps) {
+export default function EnvelopeScene({ onOpened, onInteraction, playSfx, reduced }: EnvelopeSceneProps) {
   const [opening, setOpening] = useState(false);
   const [hasOpened, setHasOpened] = useState(false);
   const onOpenedRef = useRef(onOpened);
@@ -38,6 +39,7 @@ export default function EnvelopeScene({ onOpened, playSfx, reduced }: EnvelopeSc
 
   const openLetter = () => {
     if (opening) return;
+    onInteraction();
     playSfx('paper');
     setOpening(true);
   };
@@ -57,7 +59,7 @@ export default function EnvelopeScene({ onOpened, playSfx, reduced }: EnvelopeSc
         <div className="lv-arrival-heading">
           <p className="lv-kicker">
             <span className="lv-kicker-line" aria-hidden="true" />
-            Casa Vesper · Correspondencia privada
+            Hogwarts · Correspondencia privada
             <span className="lv-kicker-line" aria-hidden="true" />
           </p>
 
@@ -87,7 +89,7 @@ export default function EnvelopeScene({ onOpened, playSfx, reduced }: EnvelopeSc
                   <span className="lv-env-letter-crest">
                     <HeartSeal decorative />
                   </span>
-                  <span className="lv-env-letter-brand">Casa Vesper</span>
+                  <span className="lv-env-letter-brand">Hogwarts</span>
                   <span className="lv-env-letter-name">Luisa</span>
                   <span className="lv-env-letter-flourish">
                     <i />
@@ -104,7 +106,7 @@ export default function EnvelopeScene({ onOpened, playSfx, reduced }: EnvelopeSc
                   <span className="lv-env-address">
                     <span className="lv-env-to">Para</span>
                     <span className="lv-env-name">Luisa</span>
-                    <span className="lv-env-from">de quien te elige cada día</span>
+                    <span className="lv-env-from">de quien te elige cada día · Duván</span>
                   </span>
                   <span className="lv-env-stamp">
                     <span className="lv-env-stamp-inner">
@@ -112,7 +114,7 @@ export default function EnvelopeScene({ onOpened, playSfx, reduced }: EnvelopeSc
                       <span>27 · VIII<br />MMXXVI</span>
                     </span>
                   </span>
-                  <span className="lv-env-postmark">CASA VESPER · N.º 100</span>
+                  <span className="lv-env-postmark">HOGWARTS · N.º 100</span>
                 </span>
 
                 <span className="lv-env-flap">

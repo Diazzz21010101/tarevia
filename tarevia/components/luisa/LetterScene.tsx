@@ -42,13 +42,13 @@ export default function LetterScene({ onContinue, playSfx, reduced }: LetterScen
           <span className="lv-corner lv-corner--br" aria-hidden="true" />
 
           <header className="lv-paper-header">
-            <span className="lv-paper-brand">Casa Vesper</span>
+            <span className="lv-paper-brand">Hogwarts</span>
             <span className="lv-paper-rule" aria-hidden="true">
               <i />
               <HeartSeal decorative />
               <i />
             </span>
-            <span className="lv-paper-ref">Acta de selección · N.º 100</span>
+            <span className="lv-paper-ref">Carta de admisión · N.º 100</span>
           </header>
 
           <h1 className="lv-letter-greeting" id="lv-letter-title" data-autofocus tabIndex={-1}>

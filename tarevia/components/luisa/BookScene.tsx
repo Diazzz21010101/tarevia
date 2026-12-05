@@ -59,14 +59,14 @@ export default function BookScene({ onContinue, playSfx, reduced }: BookScenePro
         <header className="lv-scene-head">
           <p className="lv-kicker">
             <span className="lv-kicker-line" aria-hidden="true" />
-            Casa Vesper · Capítulo V
+            Hogwarts · Capítulo V
             <span className="lv-kicker-line" aria-hidden="true" />
           </p>
           <h1 className="lv-scene-title" id="lv-book-title" data-autofocus tabIndex={-1}>
-            El <em>nombramiento</em>
+            Los <em>compromisos</em>
           </h1>
           <p className="lv-scene-lead">
-            Ningún nombramiento está completo sin sus condiciones. El libro las guarda todas.
+            Ninguna admisión está completa sin sus compromisos. El libro los guarda todos.
           </p>
         </header>
 
@@ -89,14 +89,14 @@ export default function BookScene({ onContinue, playSfx, reduced }: BookScenePro
                 <span className="lv-tome-corner lv-tome-corner--tr" />
                 <span className="lv-tome-corner lv-tome-corner--bl" />
                 <span className="lv-tome-corner lv-tome-corner--br" />
-                <span className="lv-tome-kicker">Casa Vesper</span>
+                <span className="lv-tome-kicker">Hogwarts</span>
                 <span className="lv-tome-emblem">
                   <HeartSeal decorative />
                 </span>
                 <span className="lv-tome-title">
                   Libro de
                   <br />
-                  Nombramientos
+                  Admisiones
                 </span>
                 <span className="lv-tome-rule">
                   <i />
@@ -138,13 +138,13 @@ export default function BookScene({ onContinue, playSfx, reduced }: BookScenePro
               <span className="lv-book-edge" aria-hidden="true" />
 
               <div className="lv-book-page lv-book-page--left">
-                <p className="lv-book-page-kicker">Casa Vesper · Registro del corazón</p>
+                <p className="lv-book-page-kicker">Hogwarts · Registro del corazón</p>
                 <h2 className="lv-book-page-title" ref={titleRef} tabIndex={-1}>
                   Carta de derechos
                   <span>del corazón</span>
                 </h2>
                 <p className="lv-book-intro">
-                  Desde este momento, y sin fecha de caducidad, tu nombramiento incluye los siguientes
+                  Desde este momento, y sin fecha de caducidad, tu admisión incluye los siguientes
                   artículos.
                 </p>
 

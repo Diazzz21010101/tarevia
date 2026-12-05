@@ -50,13 +50,13 @@ export default function FinalLetterScene({ onRestart, playSfx, reduced }: FinalL
           <span className="lv-corner lv-corner--br" aria-hidden="true" />
 
           <header className="lv-paper-header">
-            <span className="lv-paper-brand">Casa Vesper</span>
+            <span className="lv-paper-brand">Hogwarts</span>
             <span className="lv-paper-rule" aria-hidden="true">
               <i />
               <HeartSeal decorative />
               <i />
             </span>
-            <span className="lv-paper-ref">Última carta · N.º 100</span>
+            <span className="lv-paper-ref">Última carta de admisión · N.º 100</span>
           </header>
 
           <p className="lv-final-kicker">La última página de esta carta</p>
@@ -127,7 +127,7 @@ export default function FinalLetterScene({ onRestart, playSfx, reduced }: FinalL
 
           <div className="lv-final-letter-foot" aria-hidden="true">
             <span />
-            Casa Vesper · Correspondencia privada
+            Hogwarts · Correspondencia privada
             <span />
           </div>
         </article>

@@ -31,7 +31,7 @@ export default function Chrome({
             <HeartSeal decorative />
           </span>
           <span className="lv-brand-copy">
-            <span className="lv-brand-name">Casa Vesper</span>
+            <span className="lv-brand-name">Hogwarts</span>
             <span className="lv-brand-sub">Correspondencia privada</span>
           </span>
         </div>

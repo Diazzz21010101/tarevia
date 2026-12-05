@@ -1,9 +1,9 @@
 export const SCENE_LABELS = [
   'La llegada',
-  'La carta',
-  'El resultado',
+  'La admisión',
+  'El veredicto',
   'Las razones',
-  'El nombramiento',
+  'Los compromisos',
   'Cien días',
   'La última carta',
 ] as const;
@@ -11,7 +11,7 @@ export const SCENE_LABELS = [
 export const ROMAN = ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII'] as const;
 
 export const CONCEPT =
-  'Has sido seleccionada para ocupar un lugar que nadie más podría ocupar: el de la persona que quiero elegir todos los días de mi vida.';
+  'Has sido admitida para ocupar un lugar que nadie más podría ocupar: el de la persona que quiero elegir todos los días de mi vida.';
 
 export const SPECIAL_DATE = '27 de agosto de 2026';
 export const SPECIAL_TIME = '8:26 a. m.';
@@ -26,22 +26,22 @@ export type ProseParagraph = {
 
 export const LETTER_PARAGRAPHS: ProseParagraph[] = [
   {
-    text: 'Después de una búsqueda que probablemente ni siquiera sabías que estaba ocurriendo, tengo una noticia muy especial para ti.',
+    text: 'Después de una búsqueda que probablemente ni siquiera sabías que estaba ocurriendo, la oficina de admisiones tiene una noticia muy especial para ti.',
   },
   {
-    text: 'Entre millones de personas, entre tantas historias posibles y tantos caminos que podrían haberse cruzado, hubo alguien que terminó encontrando un lugar demasiado especial en mi vida.',
+    text: 'Entre millones de personas, entre tantas historias posibles y tantos caminos que podrían haberse cruzado, hubo una bruja excepcional que terminó encontrando un lugar demasiado especial en mi vida.',
   },
   {
     text: 'Y esa persona eres tú.',
     tone: 'strong',
   },
   {
-    text: 'Por eso, quiero comunicarte que has sido seleccionada para ocupar uno de los lugares más importantes de mi existencia: ser la dueña de mi corazón y la persona con quien deseo compartir todos los capítulos que todavía nos faltan por escribir.',
+    text: 'Por eso, quiero comunicarte que has sido admitida para ocupar uno de los lugares más importantes de mi existencia: ser la dueña de mi corazón y la persona con quien deseo compartir todos los capítulos que todavía nos faltan por escribir.',
   },
 ];
 
 export const REVEAL_NOTE =
-  'No existe una segunda candidata. No existe una lista de espera. Mi corazón ya sabe a quién quiere elegir.';
+  'No existe una segunda candidata. No existe una lista de espera. El corazón ya reconoció a su única elegida.';
 
 export const REASONS = [
   'Por la manera en que haces que mis días sean diferentes.',
@@ -50,7 +50,7 @@ export const REASONS = [
   'Porque me gusta conocerte cada día un poquito más.',
   'Porque quiero conocer tus sueños, tus miedos, tus alegrías y también tus días difíciles.',
   'Porque no necesito que seas perfecta para saber que eres especial para mí.',
-  'Porque entre todas las personas que podría encontrar, eres tú con quien quiero seguir construyendo algo bonito.',
+  'Porque entre todas las personas que podría encontrar, eres tú con quien quiero seguir construyendo algo extraordinario.',
 ] as const;
 
 export const CONDITIONS = [
@@ -60,14 +60,14 @@ export const CONDITIONS = [
   'Disponibilidad para escuchar tus historias, incluso las más pequeñas.',
   'Acompañamiento en los días buenos y en los complicados.',
   'Renovación diaria de mi decisión de seguir eligiéndote.',
-  'Una cantidad indefinida de recuerdos que todavía tenemos que construir.',
+  'Una cantidad indefinida de recuerdos que todavía tenemos que construir, dentro y fuera del castillo.',
 ] as const;
 
 export const CONDITIONS_WARNING =
-  'Advertencia: este nombramiento puede provocar sonrisas inesperadas, ganas de abrazar y exceso de amor.';
+  'Advertencia: esta admisión puede provocar sonrisas inesperadas, ganas de abrazar y exceso de amor.';
 
 export const DAYS_PARAGRAPHS = [
-  'Quizás para otras personas cien días no parezcan demasiado tiempo, pero para mí representan cien días de conversaciones, sonrisas, aprendizajes, momentos especiales y una historia que apenas está comenzando.',
+  'Quizás para otras personas cien días no parezcan demasiado tiempo, pero para mí representan cien días de conversaciones, sonrisas, aprendizajes, momentos especiales y una historia mágica que apenas está comenzando.',
   'No quiero que estos cien días sean solamente un recuerdo bonito. Quiero que sean el primero de muchísimos aniversarios que podamos celebrar.',
 ] as const;
 
